@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/img/icon.png" width="112" alt="Proteus app icon"></p>
 <h1 align="center">Proteus：古い iMac をほかのパソコンのモニターに</h1>
 <p align="center">Mac mini、MacBook、Ubuntu のワイヤレス画面として使えます。変換アダプタも分解も不要です。</p>
-<p align="center"><a href="https://proteus.argonixy.com">公式サイト</a> | <a href="#対応機種">対応機種</a> | <a href="#よくある質問">よくある質問</a></p>
+<p align="center"><a href="https://argonixy.com/ja/proteus/">公式サイト</a> | <a href="#対応機種">対応機種</a> | <a href="#よくある質問">よくある質問</a></p>
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | 日本語</p>
 
 <p align="center"><img src="docs/img/cover.png" alt="古い iMac をモニターとして使い、Mac mini を表示している画面"></p>
@@ -101,6 +101,6 @@ Ubuntu Desktop（GNOME、Wayland）で使えます。
 
 ## 購入
 
-30 米ドルの買い切りです。[proteus.argonixy.com](https://proteus.argonixy.com) で近日発売予定です。Proteus は商用ソフトウェアのため、ソースコードは公開していません。アプリの表示言語は英語と繁体字中国語です。日本語表示にはまだ対応していません。
+30 米ドルの買い切りです。[argonixy.com/ja/proteus](https://argonixy.com/ja/proteus/) で近日発売予定です。Proteus は商用ソフトウェアのため、ソースコードは公開していません。アプリの表示言語は英語と繁体字中国語です。日本語表示にはまだ対応していません。
 
 <sub>Proteus は独立したソフトウェアで、Apple および Canonical とは関係ありません。iMac、MacBook、Mac mini、macOS、AirPlay は Apple Inc. の商標です。Ubuntu は Canonical Ltd. の商標です。</sub>

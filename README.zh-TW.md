@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/img/icon.png" width="112" alt="Proteus app icon"></p>
 <h1 align="center">Proteus：把舊 iMac 變成其他電腦的螢幕</h1>
 <p align="center">Mac mini、MacBook、Ubuntu 電腦都能用它當無線螢幕。不用轉接線，不用拆機。</p>
-<p align="center"><a href="https://proteus.argonixy.com">官方網站</a> | <a href="#我的電腦能用嗎">支援的電腦</a> | <a href="#常見問題">常見問題</a></p>
+<p align="center"><a href="https://argonixy.com/zh/proteus/">官方網站</a> | <a href="#我的電腦能用嗎">支援的電腦</a> | <a href="#常見問題">常見問題</a></p>
 <p align="center"><a href="README.md">English</a> | 繁體中文 | <a href="README.ja.md">日本語</a></p>
 
 <p align="center"><img src="docs/img/cover.png" alt="舊 iMac 當螢幕，正在顯示 Mac mini，上方可以切換電腦"></p>
@@ -101,6 +101,6 @@ Mac 會請你允許「螢幕錄製」和「區域網路」。想從 iMac 操作�
 
 ## 取得 Proteus
 
-30 美元，買斷一次。即將在 [proteus.argonixy.com](https://proteus.argonixy.com) 開賣。Proteus 是商業軟體，沒有公開原始碼。介面有英文和繁體中文。
+30 美元，買斷一次。即將在 [argonixy.com/zh/proteus](https://argonixy.com/zh/proteus/) 開賣。Proteus 是商業軟體，沒有公開原始碼。介面有英文和繁體中文。
 
 <sub>Proteus 是獨立開發的軟體，和 Apple、Canonical 沒有關係。iMac、MacBook、Mac mini、macOS、AirPlay 是 Apple Inc. 的商標，Ubuntu 是 Canonical Ltd. 的商標。</sub>

@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/img/icon.png" width="112" alt="Proteus app icon"></p>
 <h1 align="center">Proteus: use an old iMac as a monitor for your other computers</h1>
 <p align="center">A wireless screen for your Mac mini, MacBook or Ubuntu computer. No adapter, no cable, no taking the iMac apart.</p>
-<p align="center"><a href="https://proteus.argonixy.com">Website</a> | <a href="#will-it-work-with-my-computers">Compatibility</a> | <a href="#questions">Questions</a></p>
+<p align="center"><a href="https://argonixy.com/proteus/">Website</a> | <a href="#will-it-work-with-my-computers">Compatibility</a> | <a href="#questions">Questions</a></p>
 <p align="center">English | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.ja.md">日本語</a></p>
 
 <p align="center"><img src="docs/img/cover.png" alt="An old iMac used as a monitor, showing a Mac mini with a bar to switch between computers"></p>
@@ -101,6 +101,6 @@ No. The two computers talk to each other directly on your network, and the conne
 
 ## Get Proteus
 
-US$30, paid once. Sales open soon at [proteus.argonixy.com](https://proteus.argonixy.com). Proteus is commercial software, so its source code is not published. The app speaks English and Traditional Chinese.
+US$30, paid once. Sales open soon at [argonixy.com/proteus](https://argonixy.com/proteus/). Proteus is commercial software, so its source code is not published. The app speaks English and Traditional Chinese.
 
 <sub>Proteus is independent software, not affiliated with Apple or Canonical. iMac, MacBook, Mac mini, macOS and AirPlay are trademarks of Apple Inc. Ubuntu is a trademark of Canonical Ltd.</sub>
