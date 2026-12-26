@@ -101,6 +101,6 @@ Ubuntu Desktop（GNOME、Wayland）で使えます。
 
 ## 購入
 
-30 米ドルの買い切りです。[argonixy.com/ja/proteus](https://argonixy.com/ja/proteus/) で近日発売予定です。Proteus は商用ソフトウェアのため、ソースコードは公開していません。アプリの表示言語は英語と繁体字中国語です。日本語表示にはまだ対応していません。
+30 米ドルの買い切りです。[Proteus を購入](https://buy.polar.sh/polar_cl_VJozyE7l7hm0fcfLUvgvNQWI6plvkNxBtObYP0syP16)。詳しくは [argonixy.com/ja/proteus](https://argonixy.com/ja/proteus/) をご覧ください。Proteus は商用ソフトウェアのため、ソースコードは公開していません。アプリの表示言語は英語と繁体字中国語です。日本語表示にはまだ対応していません。
 
 <sub>Proteus は独立したソフトウェアで、Apple および Canonical とは関係ありません。iMac、MacBook、Mac mini、macOS、AirPlay は Apple Inc. の商標です。Ubuntu は Canonical Ltd. の商標です。</sub>

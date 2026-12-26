@@ -101,6 +101,6 @@ No. The two computers talk to each other directly on your network, and the conne
 
 ## Get Proteus
 
-US$30, paid once. Sales open soon at [argonixy.com/proteus](https://argonixy.com/proteus/). Proteus is commercial software, so its source code is not published. The app speaks English and Traditional Chinese.
+US$30, paid once. [Buy Proteus](https://buy.polar.sh/polar_cl_VJozyE7l7hm0fcfLUvgvNQWI6plvkNxBtObYP0syP16), or read more at [argonixy.com/proteus](https://argonixy.com/proteus/). Proteus is commercial software, so its source code is not published. The app speaks English and Traditional Chinese.
 
 <sub>Proteus is independent software, not affiliated with Apple or Canonical. iMac, MacBook, Mac mini, macOS and AirPlay are trademarks of Apple Inc. Ubuntu is a trademark of Canonical Ltd.</sub>

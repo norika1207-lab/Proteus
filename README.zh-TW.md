@@ -101,6 +101,6 @@ Mac 會請你允許「螢幕錄製」和「區域網路」。想從 iMac 操作�
 
 ## 取得 Proteus
 
-30 美元，買斷一次。即將在 [argonixy.com/zh/proteus](https://argonixy.com/zh/proteus/) 開賣。Proteus 是商業軟體，沒有公開原始碼。介面有英文和繁體中文。
+30 美元，買斷一次。[購買 Proteus](https://buy.polar.sh/polar_cl_VJozyE7l7hm0fcfLUvgvNQWI6plvkNxBtObYP0syP16)，詳細介紹在 [argonixy.com/zh/proteus](https://argonixy.com/zh/proteus/)。Proteus 是商業軟體，沒有公開原始碼。介面有英文和繁體中文。
 
 <sub>Proteus 是獨立開發的軟體，和 Apple、Canonical 沒有關係。iMac、MacBook、Mac mini、macOS、AirPlay 是 Apple Inc. 的商標，Ubuntu 是 Canonical Ltd. 的商標。</sub>
