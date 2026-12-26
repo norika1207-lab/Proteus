@@ -1,0 +1,102 @@
+<p align="center"><img src="docs/img/icon.png" width="112" alt="Proteus app icon"></p>
+<h1 align="center">Proteus：把舊 iMac 變成其他電腦的螢幕</h1>
+<p align="center">Mac mini、MacBook、Ubuntu 電腦都能用它當無線螢幕。不用轉接線，不用拆機。</p>
+<p align="center"><a href="https://proteus.argonixy.com">官方網站</a> | <a href="#我的電腦能用嗎">支援的電腦</a> | <a href="#常見問題">常見問題</a></p>
+<p align="center"><a href="README.md">English</a> | 繁體中文 | <a href="README.ja.md">日本語</a></p>
+
+<p align="center"><img src="docs/img/cover.png" alt="舊 iMac 當螢幕，正在顯示 Mac mini，上方可以切換電腦"></p>
+
+舊 iMac 跑不動新軟體，螢幕卻還很好。Proteus 是一個 Mac App，讓它變成家裡其他電腦的螢幕。系統停在 High Sierra 或 Mojave 的 iMac 也能用，而且能接 Apple 晶片的 Mac，這是 Apple 自己的「目標顯示器模式」做不到的。
+
+## 可以拿來做什麼
+
+- 把舊 Intel iMac 當成 Apple 晶片 Mac 的無線螢幕
+- Mac mini 或 Ubuntu 主機不用另外買螢幕
+- 從畫面上方切換好幾台電腦，像 KVM 切換器，但不用買硬體
+- 用 iMac 的鍵盤滑鼠直接操作每一台
+- 畫面只在家裡的網路傳，有加密，不用註冊帳號
+
+| 從上方切換到任何一台 | 縮圖看得到每台在做什麼 |
+| --- | --- |
+| <img src="docs/img/switch.png" alt="iMac 切換到 MacBook"> | <img src="docs/img/photos.png" alt="iMac 切換到書房的電腦"> |
+
+這些是 0.1 版的真實截圖，裡面的桌面內容是示範。
+
+## 目標顯示器模式的替代方案
+
+很多人買了新 Mac 才發現目標顯示器模式（Target Display Mode）不能用了。下面是各種做法能用的範圍。
+
+|  | 目標顯示器模式 | AirPlay 到 Mac | Proteus |
+| --- | --- | --- | --- |
+| 能當螢幕的 iMac | 2009 到 2014 年中的大部分機型 | iMac Pro，或 2018 年以後的機型 | macOS 10.13 以上的 Intel iMac |
+| 那台 iMac 的系統 | 10.13.6 以下 | 12 以上 | 10.13 以上 |
+| 能接 Apple 晶片的 Mac | 不行 | 可以 | 可以，macOS 13 以上 |
+| 能接 Ubuntu | 不行 | 不行 | 可以 |
+| 連線方式 | Thunderbolt 或 Mini DisplayPort 線 | AirPlay | 家裡的網路，Wi-Fi 或網路線 |
+
+Apple 的條件取自官方說明：[目標顯示器模式](https://support.apple.com/en-us/105126)與[接續互通](https://support.apple.com/en-us/108046)，查閱日期 2026 年 12 月 26 日。
+
+## 三步就接上
+
+1. 在舊 iMac 打開 Proteus，它會像螢幕一樣等待，並顯示一行要貼的指令。
+2. 在另一台電腦的終端機貼上那一行，Mac 和 Ubuntu 各有一行。
+3. 在 iMac 上點那台電腦的名字。
+
+Mac 會請你允許「螢幕錄製」和「區域網路」。想從 iMac 操作那台 Mac，再到「輔助使用」打開 Proteus Sender。
+
+## 我的電腦能用嗎
+
+| 用途 | 可以用 | 補充 |
+| --- | --- | --- |
+| 當螢幕 | Intel Mac，macOS 10.13 以上；Apple 晶片 Mac，macOS 11 以上 | iMac 和 MacBook 都可以 |
+| 送畫面的 Mac | Apple 晶片，macOS 13 以上 | Intel Mac 目前不能當來源 |
+| 送畫面的 Ubuntu | Ubuntu 桌面版（GNOME、Wayland） | 貼一行就裝好 |
+| 網路 | 同一個家用網路 | 網路線最穩，Wi-Fi 建議用 5GHz |
+
+我們自己測試用的是 2013 年底的 27 吋 iMac，系統 macOS 10.14.2。
+
+## 快捷鍵
+
+| 按鍵 | 功能 |
+| --- | --- |
+| control + option + command + 1 到 9 | 直接切到那一台 |
+| control + option + command + 左右鍵 | 上一台或下一台 |
+| control + option + command + M | 聲音開關 |
+
+## 目前還做不到的
+
+- 不能當延伸螢幕。你看到並操作的是那台電腦原本的畫面。
+- 還不支援 Windows，正在測試。
+- 畫面走網路，會有一點延遲，不適合動作遊戲。
+
+## 常見問題
+
+### 舊 iMac 可以當 M1、M2、M3、M4 Mac 的螢幕嗎？
+
+可以。Proteus 支援 macOS 13 以上的 Apple 晶片 Mac。目標顯示器模式只能接 2019 年以前推出的 Mac。
+
+### iMac 是 Mojave 或 Catalina 也能用嗎？
+
+可以。Proteus 支援 10.13 High Sierra 以上的 Intel iMac。
+
+### 5K iMac 可以當螢幕嗎？
+
+系統在 macOS 10.13 以上就符合條件，但我們還沒有實際測過 5K 機型。
+
+### iMac 可以當 Linux 的螢幕嗎？
+
+可以，支援 Ubuntu 桌面版（GNOME、Wayland）。
+
+### Mac mini 可以不接螢幕嗎？
+
+可以。設定一次之後，就能在 iMac 上看到並操作它。
+
+### 畫面會經過你們的伺服器嗎？
+
+不會。兩台電腦在你家的網路裡直接連線，而且有加密。
+
+## 取得 Proteus
+
+30 美元，買斷一次。即將在 [proteus.argonixy.com](https://proteus.argonixy.com) 開賣。Proteus 是商業軟體，沒有公開原始碼。介面有英文和繁體中文。
+
+<sub>Proteus 是獨立開發的軟體，和 Apple、Canonical 沒有關係。iMac、MacBook、Mac mini、macOS、AirPlay 是 Apple Inc. 的商標，Ubuntu 是 Canonical Ltd. 的商標。</sub>

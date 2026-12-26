@@ -1,0 +1,102 @@
+<p align="center"><img src="docs/img/icon.png" width="112" alt="Proteus app icon"></p>
+<h1 align="center">Proteus：古い iMac をほかのパソコンのモニターに</h1>
+<p align="center">Mac mini、MacBook、Ubuntu のワイヤレス画面として使えます。変換アダプタも分解も不要です。</p>
+<p align="center"><a href="https://proteus.argonixy.com">公式サイト</a> | <a href="#対応機種">対応機種</a> | <a href="#よくある質問">よくある質問</a></p>
+<p align="center"><a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | 日本語</p>
+
+<p align="center"><img src="docs/img/cover.png" alt="古い iMac をモニターとして使い、Mac mini を表示している画面"></p>
+
+古い iMac は動作が遅くなっても、画面はまだきれいです。Proteus は、その iMac を家にあるほかのパソコンの画面として使うための Mac アプリです。High Sierra や Mojave で止まった iMac でも動き、Apple 純正のターゲットディスプレイモードでは使えない Apple シリコン搭載 Mac にも対応します。
+
+## できること
+
+- 古い Intel iMac を Apple シリコン搭載 Mac のワイヤレスディスプレイにする
+- Mac mini や Ubuntu マシンを、モニターを買わずに使う
+- 画面上部のバーから複数のパソコンを切り替える。KVM 切替器のような使い方が機器なしでできます
+- iMac のキーボードとマウスでそのまま操作する
+- 通信は家のネットワーク内だけ。暗号化され、アカウント登録も不要
+
+| バーから切り替え | サムネイルで各パソコンの様子がわかる |
+| --- | --- |
+| <img src="docs/img/switch.png" alt="iMac の表示を MacBook に切り替えた画面"> | <img src="docs/img/photos.png" alt="iMac の表示を別のパソコンに切り替えた画面"> |
+
+バージョン 0.1 の実際の画面です。中に映っているデスクトップはサンプルです。
+
+## ターゲットディスプレイモードの代わりに
+
+新しい Mac を買ってから、ターゲットディスプレイモードが使えないと気づく方は少なくありません。それぞれの方法が使える範囲は次のとおりです。
+
+|  | ターゲットディスプレイモード | Mac への AirPlay | Proteus |
+| --- | --- | --- | --- |
+| 画面にできる iMac | 2009 年から 2014 年半ばの多くのモデル | iMac Pro、または 2018 年以降のモデル | macOS 10.13 以降の Intel iMac |
+| その iMac の macOS | 10.13.6 以前 | 12 以降 | 10.13 以降 |
+| Apple シリコン搭載 Mac | 非対応 | 対応 | 対応（macOS 13 以降） |
+| Ubuntu | 非対応 | 非対応 | 対応 |
+| 接続 | Thunderbolt または Mini DisplayPort ケーブル | AirPlay | 家のネットワーク（Wi-Fi または有線） |
+
+Apple の条件は公式サポートページ（[ターゲットディスプレイモード](https://support.apple.com/en-us/105126)、[連係機能](https://support.apple.com/en-us/108046)）によるものです。2026 年 12 月 26 日に確認しました。
+
+## 設定は 3 ステップ
+
+1. 古い iMac で Proteus を開きます。モニターのように待機し、貼り付ける 1 行が表示されます。
+2. もう一方のパソコンのターミナルに、その 1 行を貼り付けます。Mac 用と Ubuntu 用があります。
+3. iMac の画面で、そのパソコンの名前をクリックします。
+
+Mac では「画面収録」と「ローカルネットワーク」の許可を求められます。iMac から操作する場合は「アクセシビリティ」で Proteus Sender もオンにしてください。
+
+## 対応機種
+
+| 用途 | 対応 | 補足 |
+| --- | --- | --- |
+| 画面にする側 | Intel Mac（macOS 10.13 以降）、Apple シリコン搭載 Mac（macOS 11 以降） | iMac でも MacBook でも使えます |
+| 表示する Mac | Apple シリコン搭載、macOS 13 以降 | Intel Mac の表示にはまだ対応していません |
+| 表示する Ubuntu | Ubuntu Desktop（GNOME、Wayland） | 1 行でインストールできます |
+| ネットワーク | 同じ家庭内ネットワーク | 有線が最も安定します。Wi-Fi は 5 GHz をおすすめします |
+
+動作確認に使っているのは、2013 年後期の 27 インチ iMac（macOS 10.14.2）です。
+
+## キーボードショートカット
+
+| キー | 動作 |
+| --- | --- |
+| control + option + command + 1 から 9 | その番号のパソコンに切り替え |
+| control + option + command + 左右矢印 | 前または次のパソコン |
+| control + option + command + M | 音声のオンとオフ |
+
+## まだできないこと
+
+- 拡張デスクトップには対応していません。相手のパソコンの画面をそのまま表示して操作します。
+- Windows にはまだ対応していません。現在テスト中です。
+- ネットワーク経由のため、わずかな遅れがあります。アクションゲームには向きません。
+
+## よくある質問
+
+### 古い iMac を M1、M2、M3、M4 の Mac のモニターにできますか？
+
+できます。Proteus は macOS 13 以降の Apple シリコン搭載 Mac に対応しています。ターゲットディスプレイモードで使えるのは 2019 年以前に発売された Mac だけです。
+
+### iMac が Mojave や Catalina でも使えますか？
+
+使えます。Proteus は 10.13 High Sierra 以降の Intel iMac に対応しています。
+
+### 5K iMac を画面にできますか？
+
+macOS 10.13 以降であれば条件を満たしますが、5K モデルでの動作確認はまだ行っていません。
+
+### iMac を Linux のモニターにできますか？
+
+Ubuntu Desktop（GNOME、Wayland）で使えます。
+
+### Mac mini をモニターなしで使えますか？
+
+使えます。一度設定すれば、iMac から表示と操作ができます。
+
+### 画面のデータはサーバーを通りますか？
+
+通りません。家のネットワーク内で 2 台が直接つながり、通信は暗号化されます。
+
+## 購入
+
+30 米ドルの買い切りです。[proteus.argonixy.com](https://proteus.argonixy.com) で近日発売予定です。Proteus は商用ソフトウェアのため、ソースコードは公開していません。アプリの表示言語は英語と繁体字中国語です。日本語表示にはまだ対応していません。
+
+<sub>Proteus は独立したソフトウェアで、Apple および Canonical とは関係ありません。iMac、MacBook、Mac mini、macOS、AirPlay は Apple Inc. の商標です。Ubuntu は Canonical Ltd. の商標です。</sub>

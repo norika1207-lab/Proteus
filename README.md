@@ -1,0 +1,102 @@
+<p align="center"><img src="docs/img/icon.png" width="112" alt="Proteus app icon"></p>
+<h1 align="center">Proteus: use an old iMac as a monitor for your other computers</h1>
+<p align="center">A wireless screen for your Mac mini, MacBook or Ubuntu computer. No adapter, no cable, no taking the iMac apart.</p>
+<p align="center"><a href="https://proteus.argonixy.com">Website</a> | <a href="#will-it-work-with-my-computers">Compatibility</a> | <a href="#questions">Questions</a></p>
+<p align="center">English | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.ja.md">日本語</a></p>
+
+<p align="center"><img src="docs/img/cover.png" alt="An old iMac used as a monitor, showing a Mac mini with a bar to switch between computers"></p>
+
+Your old iMac may be too slow for daily work, but its screen is still good. Proteus is a Mac app that turns that iMac into a screen for the other computers in your home. It works on iMacs stuck on macOS High Sierra or Mojave, and it works with Apple silicon Macs, which Apple’s own Target Display Mode does not.
+
+## What you can do with it
+
+- Use an old Intel iMac as a wireless display for an Apple silicon Mac
+- Run a headless Mac mini or Ubuntu box without buying a monitor
+- Switch between several computers from a bar at the top of the screen, like a KVM switch without the hardware
+- Control each computer with the iMac’s own keyboard and mouse
+- Keep everything on your home network, encrypted, with no account
+
+| Switch to any computer from the bar | Thumbnails show what each one is doing |
+| --- | --- |
+| <img src="docs/img/switch.png" alt="Switching the iMac to a MacBook"> | <img src="docs/img/photos.png" alt="Switching the iMac to another computer in the studio"> |
+
+These are real screenshots of version 0.1. The desktops shown inside are samples.
+
+## A Target Display Mode alternative
+
+Many people find out that Target Display Mode is no longer an option when they buy a new Mac. Here is where each approach works.
+
+|  | Target Display Mode | AirPlay to Mac | Proteus |
+| --- | --- | --- | --- |
+| iMac you can use as the screen | Most 2009 to mid 2014 models | iMac Pro, or 2018 and later | Any Intel iMac on macOS 10.13 or later |
+| macOS on that iMac | 10.13.6 or earlier | 12 or later | 10.13 or later |
+| Works with Apple silicon Macs | No | Yes | Yes, macOS 13 or later |
+| Works with Ubuntu | No | No | Yes |
+| Connection | Thunderbolt or Mini DisplayPort cable | AirPlay | Your home network, Wi-Fi or Ethernet |
+
+Apple’s requirements are from its support pages on [Target Display Mode](https://support.apple.com/en-us/105126) and [Continuity](https://support.apple.com/en-us/108046), read on December 26, 2026.
+
+## Set up in three steps
+
+1. Open Proteus on the old iMac. It waits like a monitor and shows a line to paste.
+2. Paste that line into Terminal on the other computer. There is one for Mac and one for Ubuntu.
+3. Click the new computer’s name on the iMac.
+
+On a Mac, macOS asks you to allow Screen Recording and Local Network. To control that Mac from the iMac, also turn on Accessibility for Proteus Sender.
+
+## Will it work with my computers?
+
+| Use | Works with | Good to know |
+| --- | --- | --- |
+| As the screen | Intel Mac, macOS 10.13 or later. Apple silicon Mac, macOS 11 or later | iMacs and MacBooks both work |
+| Mac to show | Apple silicon, macOS 13 or later | Intel Macs cannot be shown yet |
+| Ubuntu to show | Ubuntu Desktop with GNOME on Wayland | Installed with one line |
+| Network | Same home network | Wired is best. On Wi-Fi, use 5 GHz |
+
+Our own test iMac is a 27-inch Late 2013 on macOS 10.14.2.
+
+## Keyboard shortcuts
+
+| Keys | Action |
+| --- | --- |
+| control + option + command + 1 to 9 | Go straight to that computer |
+| control + option + command + left or right | Previous or next computer |
+| control + option + command + M | Sound on or off |
+
+## What it does not do yet
+
+- It does not extend your desktop. You see and control the other computer’s own screen.
+- Windows computers are not supported yet. That version is in testing.
+- It runs over a network, so there is a small delay. It is not made for action games.
+
+## Questions
+
+### Can I use my old iMac as a monitor for an M1, M2, M3 or M4 Mac?
+
+Yes. Proteus works with Apple silicon Macs on macOS 13 or later. Target Display Mode only accepts Macs introduced in 2019 or earlier.
+
+### Does it work on an iMac with macOS Mojave or Catalina?
+
+Yes. Proteus supports Intel iMacs on 10.13 High Sierra and later.
+
+### Can a 5K iMac be the screen?
+
+It meets the requirements if it runs macOS 10.13 or later. We have not tested a 5K model ourselves.
+
+### Can I use an iMac as a monitor for Linux?
+
+Yes, for Ubuntu Desktop with GNOME on Wayland.
+
+### Can I use a Mac mini without a monitor?
+
+Yes. Set it up once, then see and control it from the iMac.
+
+### Does my screen go through your servers?
+
+No. The two computers talk to each other directly on your network, and the connection is encrypted.
+
+## Get Proteus
+
+US$30, paid once. Sales open soon at [proteus.argonixy.com](https://proteus.argonixy.com). Proteus is commercial software, so its source code is not published. The app speaks English and Traditional Chinese.
+
+<sub>Proteus is independent software, not affiliated with Apple or Canonical. iMac, MacBook, Mac mini, macOS and AirPlay are trademarks of Apple Inc. Ubuntu is a trademark of Canonical Ltd.</sub>
