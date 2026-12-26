@@ -38,7 +38,7 @@ Apple’s requirements are from its support pages on [Target Display Mode](https
 
 ## Set up in three steps
 
-1. Open Proteus on the old iMac. It waits like a monitor and shows a line to paste.
+1. Open Proteus on the old iMac and enter your license key the first time. It then waits like a monitor and shows a line to paste.
 2. Paste that line into Terminal on the other computer. There is one for Mac and one for Ubuntu.
 3. Click the new computer’s name on the iMac.
 
@@ -90,6 +90,10 @@ Yes, for Ubuntu Desktop with GNOME on Wayland.
 ### Can I use a Mac mini without a monitor?
 
 Yes. Set it up once, then see and control it from the iMac.
+
+### Do I need an internet connection?
+
+Once, to check your license key the first time you open Proteus. After that it works offline. When there is internet, it asks Polar once a day whether the key is still valid. It sends the key, never your screen.
 
 ### Does my screen go through your servers?
 
