@@ -16,7 +16,7 @@ Your old iMac may be too slow for daily work, but its screen is still good. Prot
 - Control each computer with the iMac’s own keyboard and mouse
 - Keep everything on your home network, encrypted, with no account
 
-| Switch to any computer from the bar | Thumbnails show what each one is doing |
+| Switch to any computer from the bar | Thumbnails show the last picture you saw from each one |
 | --- | --- |
 | <img src="docs/img/switch.png" alt="Switching the iMac to a MacBook"> | <img src="docs/img/photos.png" alt="Switching the iMac to another computer in the studio"> |
 
@@ -89,7 +89,9 @@ Yes, for Ubuntu Desktop with GNOME on Wayland.
 
 ### Can I use a Mac mini without a monitor?
 
-Yes. Set it up once, then see and control it from the iMac.
+Yes, after a first setup. The first time, macOS asks for permissions on the Mac mini itself, so you need to see its desktop once, for example on a borrowed monitor or TV. After that you see and control it from the iMac.
+
+Proteus runs once the Mac mini is logged in. It does not show the login screen after a restart.
 
 ### Do I need an internet connection?
 
