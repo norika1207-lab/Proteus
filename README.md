@@ -38,9 +38,11 @@ Apple’s requirements are from its support pages on [Target Display Mode](https
 
 ## Set up in three steps
 
-1. Open Proteus on the old iMac and enter your license key the first time. It then waits like a monitor and shows a line to paste.
-2. Paste that line into Terminal on the other computer. There is one for Mac and one for Ubuntu.
-3. Click the new computer’s name on the iMac.
+1. Open Proteus on the old iMac. The first time, type the email you paid with and the last 6 characters of your license key.
+2. The iMac shows a web address. Open it in a browser on the other computer and follow the steps there.
+3. The other computer appears on the iMac.
+
+The download comes with a full guide, “Start here”, with pictures and fixes for common problems.
 
 On a Mac, macOS asks you to allow Screen Recording and Local Network. To control that Mac from the iMac, also turn on Accessibility for Proteus Sender.
 
@@ -109,7 +111,7 @@ Proteus runs once the Mac mini is logged in. It does not show the login screen a
 
 ### Do I need an internet connection?
 
-Once, to check your license key the first time you open Proteus. After that it works offline. When there is internet, it asks Polar once a day whether the key is still valid. It sends the key, never your screen.
+Once, to check your license key the first time you open Proteus. After that it works offline. When there is internet, it asks Polar once a day whether the key is still valid. It sends the key, never your screen. If you activate with your email and 6 characters, those go to our own server to find your key. We do not log your email.
 
 ### Does my screen go through your servers?
 
