@@ -28,8 +28,8 @@ Many people find out that Target Display Mode is no longer an option when they b
 
 |  | Target Display Mode | AirPlay to Mac | Proteus |
 | --- | --- | --- | --- |
-| iMac you can use as the screen | Most 2009 to mid 2014 models | iMac Pro, or 2018 and later | Any Intel iMac on macOS 10.13 or later |
-| macOS on that iMac | 10.13.6 or earlier | 12 or later | 10.13 or later |
+| iMac you can use as the screen | Most 2009 to mid 2014 models | iMac Pro, or 2018 and later | Any Intel iMac on macOS 10.9 or later |
+| macOS on that iMac | 10.13.6 or earlier | 12 or later | 10.9 or later |
 | Works with Apple silicon Macs | No | Yes | Yes, macOS 13 or later |
 | Works with Ubuntu | No | No | Yes |
 | Connection | Thunderbolt or Mini DisplayPort cable | AirPlay | Your home network, Wi-Fi or Ethernet |
@@ -48,12 +48,24 @@ On a Mac, macOS asks you to allow Screen Recording and Local Network. To control
 
 | Use | Works with | Good to know |
 | --- | --- | --- |
-| As the screen | Intel Mac, macOS 10.13 or later. Apple silicon Mac, macOS 11 or later | iMacs and MacBooks both work |
-| Mac to show | Apple silicon, macOS 13 or later | Intel Macs cannot be shown yet |
+| As the screen | Intel Mac, macOS 10.9 or later. Apple silicon Mac, macOS 11 or later | iMacs and MacBooks both work |
+| Mac to show | Apple silicon, macOS 13 or later. Intel Mac, macOS 10.9 or later | On macOS 12 and earlier you get the picture without sound, and Mirror only |
 | Ubuntu to show | Ubuntu Desktop with GNOME on Wayland | Installed with one line |
+| Ubuntu without a monitor | Ubuntu Server 24.04. The installer asks first, then adds a desktop | Tested in an ARM virtual machine only |
 | Network | Same home network | Wired is best. On Wi-Fi, use 5 GHz |
 
-Our own test iMac is a 27-inch Late 2013 on macOS 10.14.2.
+Our own test iMac is a 27-inch Late 2013 on macOS 10.14.2. It works there as the screen, and it can also send its picture. The app is built to run on 10.9 through 10.13 too, but we have not tried it on a Mac with those versions. If yours has one, please tell us how it goes.
+
+## Mirror or extend
+
+Move the pointer to the top center of the screen to open the bar. Under each Mac there are two buttons.
+
+- **Mirror** shows what the Mac shows.
+- **Extend** turns the screen into extra space for that Mac. Push the pointer off the left edge to reach the Mac, then drag a window back.
+
+The Mac’s own display may flicker for a few seconds the first time.
+
+Not sure your iMac will work? [Check it for free](https://argonixy.com/imac-as-monitor-checker/). Still choosing? [Compare Proteus with Luna Display, Duet Display and AirPlay](https://argonixy.com/luna-display-alternative/).
 
 ## Keyboard shortcuts
 
@@ -65,7 +77,9 @@ Our own test iMac is a 27-inch Late 2013 on macOS 10.14.2.
 
 ## What it does not do yet
 
-- It does not extend your desktop. You see and control the other computer’s own screen.
+- Only a Mac can extend its desktop onto the screen. An Ubuntu computer shows its own screen.
+- We have tested the extended desktop on macOS 26.4 and 26.5. We have not tested it with another monitor plugged into the Mac.
+- If the screen you extend onto is a Retina display, such as a MacBook or a 5K iMac, extending has not been tested on every macOS version. If it cannot start, the screen shows the same picture as the Mac instead.
 - Windows computers are not supported yet. That version is in testing.
 - It runs over a network, so there is a small delay. It is not made for action games.
 
@@ -77,11 +91,11 @@ Yes. Proteus works with Apple silicon Macs on macOS 13 or later. Target Display 
 
 ### Does it work on an iMac with macOS Mojave or Catalina?
 
-Yes. Proteus supports Intel iMacs on 10.13 High Sierra and later.
+Yes. Proteus supports Intel iMacs on 10.9 Mavericks and later. We test on 10.14.2 Mojave.
 
 ### Can a 5K iMac be the screen?
 
-It meets the requirements if it runs macOS 10.13 or later. We have not tested a 5K model ourselves.
+It meets the requirements if it runs macOS 10.9 or later. We have not tested a 5K model ourselves.
 
 ### Can I use an iMac as a monitor for Linux?
 

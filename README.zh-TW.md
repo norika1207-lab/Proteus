@@ -28,8 +28,8 @@
 
 |  | 目標顯示器模式 | AirPlay 到 Mac | Proteus |
 | --- | --- | --- | --- |
-| 能當螢幕的 iMac | 2009 到 2014 年中的大部分機型 | iMac Pro，或 2018 年以後的機型 | macOS 10.13 以上的 Intel iMac |
-| 那台 iMac 的系統 | 10.13.6 以下 | 12 以上 | 10.13 以上 |
+| 能當螢幕的 iMac | 2009 到 2014 年中的大部分機型 | iMac Pro，或 2018 年以後的機型 | macOS 10.9 以上的 Intel iMac |
+| 那台 iMac 的系統 | 10.13.6 以下 | 12 以上 | 10.9 以上 |
 | 能接 Apple 晶片的 Mac | 不行 | 可以 | 可以，macOS 13 以上 |
 | 能接 Ubuntu | 不行 | 不行 | 可以 |
 | 連線方式 | Thunderbolt 或 Mini DisplayPort 線 | AirPlay | 家裡的網路，Wi-Fi 或網路線 |
@@ -48,12 +48,24 @@ Mac 會請你允許「螢幕錄製」和「區域網路」。想從 iMac 操作�
 
 | 用途 | 可以用 | 補充 |
 | --- | --- | --- |
-| 當螢幕 | Intel Mac，macOS 10.13 以上；Apple 晶片 Mac，macOS 11 以上 | iMac 和 MacBook 都可以 |
-| 送畫面的 Mac | Apple 晶片，macOS 13 以上 | Intel Mac 目前不能當來源 |
+| 當螢幕 | Intel Mac，macOS 10.9 以上；Apple 晶片 Mac，macOS 11 以上 | iMac 和 MacBook 都可以 |
+| 送畫面的 Mac | Apple 晶片，macOS 13 以上；Intel Mac，macOS 10.9 以上 | macOS 12 以前的系統只有畫面、沒有聲音，也只能用「相同畫面」 |
 | 送畫面的 Ubuntu | Ubuntu 桌面版（GNOME、Wayland） | 貼一行就裝好 |
+| 沒接螢幕的 Ubuntu | Ubuntu Server 24.04，安裝時會先問，再裝桌面 | 只在 ARM 虛擬機測過 |
 | 網路 | 同一個家用網路 | 網路線最穩，Wi-Fi 建議用 5GHz |
 
-我們自己測試用的是 2013 年底的 27 吋 iMac，系統 macOS 10.14.2。
+我們自己測試用的是 2013 年底的 27 吋 iMac，系統 macOS 10.14.2，當螢幕和送畫面都測過。程式也做成 10.9 到 10.13 能跑，但我們還沒有在這些版本的 Mac 上實際試過。你的電腦剛好是這些版本的話，歡迎告訴我們結果。
+
+## 相同畫面或延伸桌面
+
+滑鼠移到畫面最上方正中央，切換列會出現。每台 Mac 下面有兩顆按鈕。
+
+- 「相同畫面」：顯示那台 Mac 原本的畫面。
+- 「延伸桌面」：這個螢幕變成那台 Mac 多出來的空間。滑鼠往左推出畫面就會到那台 Mac，再把視窗拖過來。
+
+第一次開啟時，Mac 自己的螢幕可能會閃幾秒。
+
+不確定你的 iMac 能不能用？[免費檢查](https://argonixy.com/zh/imac-as-monitor-checker/)。還在比較？[Proteus 和 Luna Display、Duet Display、AirPlay 的比較（英文）](https://argonixy.com/luna-display-alternative/)。
 
 ## 快捷鍵
 
@@ -65,7 +77,9 @@ Mac 會請你允許「螢幕錄製」和「區域網路」。想從 iMac 操作�
 
 ## 目前還做不到的
 
-- 不能當延伸螢幕。你看到並操作的是那台電腦原本的畫面。
+- 只有 Mac 能延伸桌面。Ubuntu 電腦顯示的是它原本的畫面。
+- 延伸桌面在 macOS 26.4 和 26.5 上測過。Mac 另外接著螢幕的情況還沒測過。
+- 如果拿來當螢幕的是 Retina 螢幕（例如 MacBook 或 5K iMac），延伸桌面還沒在所有系統版本上測過。開不起來時，會改成顯示和 Mac 相同的畫面。
 - 還不支援 Windows，正在測試。
 - 畫面走網路，會有一點延遲，不適合動作遊戲。
 
@@ -77,11 +91,11 @@ Mac 會請你允許「螢幕錄製」和「區域網路」。想從 iMac 操作�
 
 ### iMac 是 Mojave 或 Catalina 也能用嗎？
 
-可以。Proteus 支援 10.13 High Sierra 以上的 Intel iMac。
+可以。Proteus 支援 10.9 Mavericks 以上的 Intel iMac，我們實際測過的是 10.14.2 Mojave。
 
 ### 5K iMac 可以當螢幕嗎？
 
-系統在 macOS 10.13 以上就符合條件，但我們還沒有實際測過 5K 機型。
+系統在 macOS 10.9 以上就符合條件，但我們還沒有實際測過 5K 機型。
 
 ### iMac 可以當 Linux 的螢幕嗎？
 
